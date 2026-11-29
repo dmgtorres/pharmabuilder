@@ -109,6 +109,10 @@ Updates to this document will be described here.
 
 Initial version.
 
+### 0.1.1 (2026-09-19)
+
+Updated README file and requirements.txt, making the program easier to install on a new device by following the updated tutorial.
+
 ## Credits and licensing
 
 Copyright (c) 2025 André Maio, Diogo Torres, Pedro Lourenço (NOVA University Lisbon). All rights reserved.
@@ -119,4 +123,4 @@ This program is licensed under the GNU General Public License (version 3.0).
 
 - André Maio <<andremarquesmaio@gmail.com>>
 - Diogo Torres <<dm.torres@campus.fct.unl.pt>>
-- Pedro Lourenço <<pg.lourenco@campus.fct.unl.pt>>
+- Pedro Lourenço <<pedro.lourenco.4816@gmail.com>>
